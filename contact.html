@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Velora Curtains</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      body { font-family: "Inter", sans-serif; background: #f6f4ff; color: #27324b; }
+      .hero-card { background: linear-gradient(135deg, #2b224f, #8b5cf6); color: white; }
+      .btn-primary { background-color: #8b5cf6; border-color: #8b5cf6; }
+      .btn-primary:hover { background-color: #7748df; border-color: #7748df; }
+      .section-card { border-radius: 1.5rem; background: white; box-shadow: 0 20px 45px rgba(117, 84, 218, 0.12); }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Velora Curtains</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+            <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+            <li class="nav-item"><a class="nav-link" href="profile.html">Profile</a></li>
+            <li class="nav-item"><a class="nav-link" href="cart.html">Cart <span class="badge bg-light text-dark" id="cartCount">0</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-card py-5">
+      <div class="container py-5">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <p class="text-uppercase fw-semibold text-warning">Get in touch</p>
+            <h1 class="display-5 fw-bold">We are ready to help you style your space.</h1>
+            <p class="lead">Speak with our support team for fabric suggestions, custom orders, or installation questions.</p>
+          </div>
+          <div class="col-lg-5">
+            <div class="section-card p-4">
+              <h5 class="fw-bold">Contact details</h5>
+              <p class="mb-1"><strong>Email:</strong> hello@velora.com</p>
+              <p class="mb-1"><strong>Phone:</strong> +1 555 0198</p>
+              <p class="mb-1"><strong>Address:</strong> 88 Harbor Avenue, Suite 301</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container py-5">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="section-card p-4 p-lg-5">
+            <h2 class="fw-bold mb-3">Send us a message</h2>
+            <p class="text-muted">Tell us about your project, preferred colors, and window measurements. We will follow up within one business day.</p>
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Full name</label>
+                  <input type="text" class="form-control" id="name" required />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" required />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Subject</label>
+                  <input type="text" class="form-control" id="subject" required />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-control" rows="5" id="message" required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary">Submit request</button>
+                </div>
+                <div class="col-12 alert alert-success d-none" id="contactSuccess"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="section-card p-4 p-lg-5">
+            <h3 class="fw-bold mb-3">Frequently asked questions</h3>
+            <div class="accordion" id="faqAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne">Do you offer custom measurements?</button>
+                </h2>
+                <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Yes, our stylist team can help you choose the exact width, height, and fullness for your space.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo">Can I book a consultation?</button>
+                </h2>
+                <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Absolutely. We offer phone and online consultations for homeowners, offices, and hospitality clients.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree">How quickly do orders ship?</button>
+                </h2>
+                <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">Most orders leave our studio within 48 hours of payment confirmation.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-card p-4 p-lg-5 mt-4">
+        <h3 class="fw-bold mb-3">Visit our studio</h3>
+        <p class="text-muted">We welcome appointments in person and online. Our showroom is open Monday to Friday from 9:00 to 6:00.</p>
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="p-3 rounded-4 border">
+              <h6 class="fw-bold">Design consultation</h6>
+              <p class="mb-0">Choose fabric swatches, room-matching palettes, and measurement tips.</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="p-3 rounded-4 border">
+              <h6 class="fw-bold">Installation support</h6>
+              <p class="mb-0">View setup guidance, rod ideas, and hanging accessories for a polished finish.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <span>© 2026 Velora Curtains</span>
+        <span>hello@velora.com | +1 555 0198</span>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      function getCart() {
+        return JSON.parse(localStorage.getItem('veloraCart') || '[]');
+      }
+
+      function updateCartCount() {
+        const cart = getCart();
+        const total = cart.reduce((sum, item) => sum + item.quantity, 0);
+        document.getElementById('cartCount').textContent = total;
+      }
+
+      const form = document.getElementById('contactForm');
+      const success = document.getElementById('contactSuccess');
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const values = Array.from(form.querySelectorAll('input, textarea')).map(field => field.value.trim());
+        const [name, email, subject, message] = values;
+        if (!name || !email || !subject || !message) {
+          success.className = 'col-12 alert alert-danger';
+          success.textContent = 'Please complete every field before sending your request.';
+          return;
+        }
+        if (!email.includes('@')) {
+          success.className = 'col-12 alert alert-danger';
+          success.textContent = 'Please enter a valid email address.';
+          return;
+        }
+        const existing = JSON.parse(localStorage.getItem('veloraMessages') || '[]');
+        existing.push({ name, email, subject, message });
+        localStorage.setItem('veloraMessages', JSON.stringify(existing));
+        success.className = 'col-12 alert alert-success';
+        success.textContent = 'Thank you! Your message has been saved and our team will reply soon.';
+        form.reset();
+      });
+
+      updateCartCount();
+    </script>
+  </body>
+</html>
